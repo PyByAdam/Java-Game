@@ -1,0 +1,12 @@
+# Fichiers compilés (inutiles sur GitHub)
+*.class
+
+# Fichiers temporaires BlueJ
+*.ctxt
+
+# Dossiers de backup automatiques de BlueJ (s'il y en a)
++libs/
+backup/
+
+# Fichiers système Windows
+Thumbs.db
